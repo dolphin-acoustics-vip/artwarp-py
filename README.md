@@ -6,7 +6,7 @@
 **A high-performance Python implementation of ARTwarp for automated categorization of tonal animal sounds.**
 
 <p align="center">
-  <a href="https://pypi.org/project/artwarp-py/1.0.2/">
+  <a href="https://pypi.org/project/artwarp-py/1.0.3/">
     <img src="https://img.shields.io/pypi/v/artwarp-py?color=blue&label=PyPI&logo=pypi&logoColor=white" alt="PyPI version"/>
   </a>
   <a href="https://pypi.org/project/artwarp-py/">
@@ -257,7 +257,7 @@ With coverage (CI requires ≥80%):
 
 If you use this software in your research, please cite:
 
-1. **This implementation:** Gronda Garrigues, P. et al. (2026). artwarp-py (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.23551892
+1. **This implementation:** Gronda Garrigues, P. et al. (2026). artwarp-py (v1.0.3). Zenodo. https://doi.org/10.5281/zenodo.23551892
 2. **Buck, J. R. & Tyack, P. L. (1993).** A quantitative measure of similarity for *Tursiops truncatus* signature whistles. *J. Acoust. Soc. Am.* **94**, 2497–2506. https://doi.org/10.1121/1.407385
 3. **Deecke, V. B., Ford, J. K. B. & Spong, P. (1999).** Quantifying complex patterns of bioacoustic variation: Use of a neural network to compare killer whale (*Orcinus orca*) dialects. *J. Acoust. Soc. Am.* **105**, 2499–2507. https://doi.org/10.1121/1.426853
 4. **Deecke, V. B. & Janik, V. M. (2006).** Automated categorization of bioacoustic signals: Avoiding perceptual pitfalls. *J. Acoust. Soc. Am.* **119**, 645–653. https://doi.org/10.1121/1.2139067
@@ -269,7 +269,7 @@ If you use this software in your research, please cite:
 ARTwarp is distributed under the **GNU Lesser General Public License v3**. See [LICENSE](LICENSE) or https://www.gnu.org/licenses/lgpl.
 
 - **Python implementation:** Pedro Gronda Garrigues (2026)  
-- **Original MATLAB:** Volker Deecke & Vincent Janik (2006)  
+- **Original MATLAB:** Volker B. Deecke & Vincent M. Janik (2006)  
 - **Original MATLAB repo:** https://github.com/dolphin-acoustics-vip/artwarp  
 
 ARTwarp is distributed under the terms of the GNU Lesser General Public
